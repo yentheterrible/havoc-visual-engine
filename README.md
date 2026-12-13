@@ -1,12 +1,12 @@
-# HAVOC / Visual Engine
+# Havoc Visual Engine
 
-**A dark, customizable Windows visualizer with Roblox foreground awareness.**
+A local Windows visualization prototype built with Python, Qt and Luau.
 
-This project combines a executor-compatible Luau data sender with a localhost-only Python/WebSocket renderer. The desktop dashboard includes the provided Havoc portrait as its brand image. There is no external account, cloud service, telemetry, or auto-update code.
+The desktop renderer receives data over a local WebSocket connection. No account, cloud service, telemetry or auto-update system is included.
 
 ## Features
 
-- Near-black, grayscale Havoc UI inspired by the supplied reference, photo branding, a live style preview, tray icon and persisted settings.
+- Grayscale dashboard, live style preview, tray icon and persistent settings.
 - **Chams ON by default:** fills projected character-part outlines (R6/R15), instead of rectangles around limbs.
 - Optional outline/glow, corner/full boxes, skeleton, names, tracers, health bars, distance text, head dots, and center markers.
 - Up to 120 FPS refresh with 30 Hz geometry packets; 60 FPS recommended.
@@ -92,11 +92,9 @@ Desktop Havoc UI (saved settings)
 - `havoc/window.py` — Windows active-process/window detection.
 - `havoc/ui.py` — desktop dashboard.
 - `havoc/settings.py` — persistent preferences.
-- `assets/havoc_logo.jpg` — user-provided brand image.
+- `assets/havoc_logo.jpg` — project artwork.
 - `tests/` — parsing, bounds, settings and transport checks.
 
-## Notes for GitHub
+## Project status
 
-The image in `assets/` is the supplied project artwork. Make sure you have permission to republish that image publicly before pushing it to GitHub. If not, replace it with an image you own or have rights to use.
-
-The app does not ship an .exe and hasn't been tested on the user's specific Windows/Roblox/executor configuration. Python syntax and core tests were checked, but the complete Qt GUI could not be run in the development environment. Python source is provided so it can be inspected and modified.
+Source-only prototype; no executable release. Python syntax and core tests were previously checked, but the full Qt GUI and live client integration still need verification. Artwork redistribution rights have not been verified.
