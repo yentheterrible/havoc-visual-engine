@@ -29,4 +29,4 @@ The bridge accepts geometry at 30 Hz; the renderer offers 30, 60 or 120 FPS mode
 
 The silhouettes are projected 2D approximations of rig parts, not native Roblox highlights. Custom meshes and mixed-DPI monitor setups may display inaccurately. The overlay is foreground-only by default; it does not implement capture evasion.
 
-This is a source-only prototype. Python syntax and core tests were previously checked. The full Qt GUI and live integration still need testing, and the artwork's redistribution rights have not been verified.
+This is a source-only prototype. The [core test workflow](https://github.com/yentheterrible/havoc-visual-engine/actions/runs/52925823517) passed on `32e70e3`. The full Qt GUI and live integration still need testing, and the artwork's redistribution rights have not been verified.
