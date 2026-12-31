@@ -21,7 +21,7 @@ The bridge accepts geometry at 30 Hz; the renderer offers 30, 60 or 120 FPS mode
 - [havoc/transport.py](havoc/transport.py): WebSocket receiver and latest-frame storage.
 - [havoc/window.py](havoc/window.py): Windows foreground-window checks.
 - [havoc/ui.py](havoc/ui.py): settings UI.
-- [universal_sender.lua](universal_sender.lua): Luau data sender.
+- [universal_sender.lua](universal_sender.lua): Luau data sender; `potassium_sender.lua` is an identical copy retained for the older filename.
 - [protocol_example.json](protocol_example.json): example packet.
 - [tests/](tests/): parsing, bounds, settings and transport tests.
 
